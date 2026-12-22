@@ -4,6 +4,8 @@ Hi, I'm Sugi. I make web services, games, audio plugins and AI agents, and I usu
 
 ### Now playing
 
+<img src="assets/pad-agents.svg" height="15" alt=""> **[The Ultimate Reading](https://github.com/fernsugi/the-ultimate-reading)** is one prompt that turns your AI into a birth reader. It reads you seven ways and keeps only what five agree on.
+
 <img src="assets/pad-languages.svg" height="15" alt=""> **[Zhongb](https://github.com/fernsugi/zhongb)** writes Mandarin in Latin letters with one rule: each spelling makes exactly one sound.
 
 <img src="assets/pad-languages.svg" height="15" alt=""> **[Language Surface](https://github.com/fernsugi/language-surface)** is a translation manager for developers that runs entirely in your browser. [Try it](https://fernsugi.github.io/language-surface).
