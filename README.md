@@ -4,11 +4,11 @@ Hi, I'm Sugi. I make web services, games, audio plugins and AI agents, and I usu
 
 ### Now playing
 
-<img src="assets/pad-languages.svg" height="15" alt=""> **[Zhongb](https://github.com/fernsugi/zhongb)** is a way to write Mandarin in the Latin alphabet so that it reads the way it sounds.
+<img src="assets/pad-languages.svg" height="15" alt=""> **[Zhongb](https://github.com/fernsugi/zhongb)** writes Mandarin in Latin letters with one rule: each spelling makes exactly one sound.
 
-<img src="assets/pad-languages.svg" height="15" alt=""> **[Language Surface](https://github.com/fernsugi/language-surface)** adds a new language to an app in one click.
+<img src="assets/pad-languages.svg" height="15" alt=""> **[Language Surface](https://github.com/fernsugi/language-surface)** is a translation manager for developers that runs entirely in your browser. [Try it](https://fernsugi.github.io/language-surface).
 
-<img src="assets/pad-agents.svg" height="15" alt=""> **[Yggdrasil](https://github.com/fernsugi/yggdrasil)** is a self-hosted memory for teams. It keeps every work decision where any AI tool can search for it.
+<img src="assets/pad-agents.svg" height="15" alt=""> **[Yggdrasil](https://github.com/fernsugi/yggdrasil)** will be a self-hosted memory for teams, with every work decision saved where any AI tool can search for it. It's still in the design phase.
 
 <img src="assets/pad-agents.svg" height="15" alt=""> **[x402 API server](https://github.com/fernsugi/x402-api-server)** and its **[MCP server](https://github.com/fernsugi/x402-api-mcp-server)** let AI agents pay for crypto and DeFi data one call at a time.
 
